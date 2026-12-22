@@ -6,7 +6,7 @@
     {
       "name": "glossary",
       "source": "./plugins/glossary",
-      "description": "Glossary + plain-language translator for any project"
+      "description": "Domain research and glossary for any project, loaded into new sessions"
     }
   ]
 }

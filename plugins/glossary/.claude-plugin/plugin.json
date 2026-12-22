@@ -1,8 +1,8 @@
 {
   "name": "glossary",
-  "version": "1.0.0",
-  "description": "Creates and maintains a plain-language glossary and translator for the current project",
+  "version": "2.0.0",
+  "description": "Researches the project's domain and writes a map of its terms, methods and standards, then loads it into new sessions",
   "author": { "name": "DimitriosBatsinis" },
   "license": "MIT",
-  "keywords": ["glossary", "translator", "documentation"]
+  "keywords": ["glossary", "domain", "research", "onboarding", "documentation"]
 }

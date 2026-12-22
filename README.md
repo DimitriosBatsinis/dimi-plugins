@@ -6,10 +6,12 @@ A personal [Claude Code](https://code.claude.com) plugin marketplace.
 
 ### `glossary`
 
-Turns any project into one that has a standing **glossary keeper and plain-language
-translator**. Run the command and it reads the project, writes a `glossary.md` (plus a
-`glossary-open-issues.md` for terms used loosely or inconsistently), and from then on
-translates your plain-language phrases into the project's correct terminology.
+Researches the domain your project is in and writes a `glossary.md` with what you need to
+know to work in it: the vocabulary, the sub-areas, the standard methods, the industry
+standards and the usual mistakes, plus a list of what the project hasn't dealt with yet.
+A session-start hook then loads a brief from that file into every new session of the
+project, so the agent starts with the domain knowledge too. See the
+[plugin README](plugins/glossary/README.md).
 
 ## Install
 
@@ -20,7 +22,8 @@ claude plugin marketplace add DimitriosBatsinis/glossary-marketplace
 claude plugin install glossary@dimi-plugins
 ```
 
-Then, in any project, invoke it with `/glossary:glossary`.
+Then, in any project, invoke it with `/glossary:glossary`, or with
+`/glossary:glossary <topic>` to go deeper on one area.
 
 ### Update later
 

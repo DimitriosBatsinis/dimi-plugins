@@ -1,13 +1,43 @@
 # glossary
 
-A Claude Code command that turns any project into one with a standing **glossary keeper
-and plain-language translator**.
+A Claude Code plugin that researches the domain your project is in and writes down what
+you need to know to work in it: the vocabulary, the sub-areas, the standard methods, the
+industry standards and the usual mistakes. It is for working in a field you are new to,
+where neither you nor the agent knows what you are missing.
 
-Run `/glossary:glossary` in a project and it reads whatever is there (files, README,
-docs, and the conversation), infers the domain, and writes a `glossary.md` with a
-plain-language → precise-term quick-reference plus grouped term entries. It also keeps a
-`glossary-open-issues.md` noting any terms the project uses loosely or inconsistently.
-After that first pass it stays available to translate your everyday phrasing into the
-project's correct terminology on demand, adding new terms as they come up.
+You say "protect my Linux server"; the map tells you this is called hardening, that it
+splits into SSH daemon hardening, PAM, SELinux and more, and that the CIS Benchmarks are
+the usual checklist.
 
-No setup or dependencies — it only reads the project and writes `glossary-*.md` files.
+## Use
+
+Run `/glossary:glossary` in a project. It reads the project and the conversation, works
+out the domain, researches it (on the web when it can), and writes `glossary.md` in
+`docs/` if that folder exists, otherwise at the project root. The file holds:
+
+- an agent brief: a compact summary for new sessions;
+- a table from everyday phrases to the proper terms;
+- a map of the domain's areas and sub-areas;
+- a section per area with key terms, standard methods, standards and references, tools
+  and common mistakes;
+- a list of what the project hasn't dealt with yet;
+- the sources it used.
+
+Run `/glossary:glossary <topic>` to go deeper on one area, in your own words, for
+example `/glossary:glossary keeping the server safe`. Running the command again updates
+the existing file.
+
+## In later sessions
+
+A session-start hook looks for `glossary.md` in the project. When it finds one, it loads
+the agent brief into the new session and tells the agent to use the proper terms, follow
+the listed standards, and point out when work leaves the mapped areas. In projects
+without a `glossary.md` the hook does nothing.
+
+The hook is a bash script, so it needs bash on the machine (Linux, macOS, WSL or Git
+Bash).
+
+## Limits
+
+The command is told to write only `glossary.md` and to change nothing else. That is an
+instruction to the model, not an enforced restriction.
