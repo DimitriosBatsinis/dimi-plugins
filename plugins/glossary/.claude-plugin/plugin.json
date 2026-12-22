@@ -1,0 +1,8 @@
+{
+  "name": "glossary",
+  "version": "1.0.0",
+  "description": "Creates and maintains a plain-language glossary and translator for the current project",
+  "author": { "name": "DimitriosBatsinis" },
+  "license": "MIT",
+  "keywords": ["glossary", "translator", "documentation"]
+}

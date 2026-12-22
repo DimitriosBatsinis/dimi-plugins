@@ -1,0 +1,12 @@
+{
+  "name": "dimi-plugins",
+  "owner": { "name": "DimitriosBatsinis" },
+  "description": "Dimi's reusable Claude Code plugins",
+  "plugins": [
+    {
+      "name": "glossary",
+      "source": "./plugins/glossary",
+      "description": "Glossary + plain-language translator for any project"
+    }
+  ]
+}
