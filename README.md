@@ -24,7 +24,7 @@ See the [plugin README](plugins/discovery/README.md).
 On any machine with the `claude` CLI:
 
 ```bash
-claude plugin marketplace add DimitriosBatsinis/glossary-marketplace
+claude plugin marketplace add DimitriosBatsinis/dimi-plugins
 claude plugin install glossary@dimi-plugins
 claude plugin install discovery@dimi-plugins
 ```

@@ -7,7 +7,7 @@ and checks it critically. Everything ends up in one document you can come back t
 ## Install
 
 ```
-/plugin install discovery --marketplace DimitriosBatsinis/glossary-marketplace
+/plugin install discovery --marketplace DimitriosBatsinis/dimi-plugins
 ```
 
 ## Use
