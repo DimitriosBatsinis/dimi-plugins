@@ -7,6 +7,11 @@
       "name": "glossary",
       "source": "./plugins/glossary",
       "description": "Domain research and glossary for any project, loaded into new sessions"
+    },
+    {
+      "name": "discovery",
+      "source": "./plugins/discovery",
+      "description": "Turns a vague or broad goal in an unfamiliar field into a clear, checked plan"
     }
   ]
 }
